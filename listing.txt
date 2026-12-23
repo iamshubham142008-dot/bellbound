@@ -1,0 +1,15 @@
+Bellbound — The Thirteenth Hour
+Engine: js
+Category: Action
+Devices: Desktop, Android, iOS
+Orientation: Landscape
+Language: English
+
+Description
+Switch between six couriers in a city frozen in time. Dodge a boss’s strike, leave a copy of yourself firing behind you, and ring two bells at once. Choose relics across five districts and hunt for five hidden letters that can change the ending.
+
+Story
+At midnight the clock strikes thirteen and everyone vanishes except six couriers. A drop of rain holds an entire street. A voice calls from inside the clock. What was the bellmaker trying to protect?
+
+How to play
+Move with A and D or the arrow keys. Press Space twice to double jump. Hold J to fire, press K for your power, and use Q or 1–6 to change couriers. Press Shift at the left bell to dash and leave an echo. Collect the winged letters in each district’s second room. Press P to read your journal. On mobile use the on-screen controls.
